@@ -14,7 +14,8 @@ export const CONFIG = {
   nameCap: 0.06,         // max 6% equity per perp
   grossCap: 0.18,        // max 18% gross; perps are volatile, MPPM punishes swings
   maxVol: 1.20,          // skip >120% annualised vol regimes
-  fundingBlock: 0.0005,  // hourly funding above 0.05% blocks adding to the paying side
+  fundingBlock: 0.0004,  // hourly funding above 0.04% blocks adding to the
+                         // paying side (~35% annualised drag if held)
   fundingScale: 0.0002,  // start scaling down above 0.02%/h against us
   haltDrawdown: 0.035,
   minTradeFrac: 0.01,
